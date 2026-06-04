@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Form Validator</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+
+    <h1>Create Account</h1>
+
+    <!-- Signup Form -->
+    <form id="signupForm">
+
+      <!-- Email Input -->
+      <input 
+        type="text"
+        id="email"
+        placeholder="Enter your email"
+      >
+
+      <!-- Password Input -->
+      <div class="password-box">
+
+        <input 
+          type="password"
+          id="password"
+          placeholder="Enter password"
+        >
+
+        <!-- Show Password Button -->
+        <button type="button" id="togglePassword">
+          Show
+        </button>
+
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="signup-btn">
+        Sign Up
+      </button>
+
+    </form>
+
+    <!-- Error / Success Message -->
+    <p id="message"></p>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
